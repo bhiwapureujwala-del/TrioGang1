@@ -1,0 +1,22 @@
+messages:
+  prefix: '&6[TrioGang] &r'
+  no-permission: '&cOnly server operators can use TrioGang commands.'
+  event-started: '&aMace Evolution event started! Everyone received a Normal Mace.'
+  event-stopped: '&eMace Evolution event stopped.'
+  event-restarted: '&aMace Evolution event restarted.'
+  normal-reset: '&aAll online players now have a Normal Mace.'
+  given: '&aGave %mace% to %player%.'
+  invalid-mace: '&cUnknown mace. Use normal, bronze, emerald, diamond, or god.'
+  player-not-found: '&cThat player is not online.'
+  cooldown: '&cGod Jump is on cooldown for %seconds%s.'
+  god-ban: '&c%victim% was permanently banned by %killer% using the GOD MACE!'
+  upgraded: '&6Your mace evolved into &e%mace%&6!'
+  reset: '&cYou were defeated. Your mace progression has reset.'
+god:
+  jump-cooldown-seconds: 30
+  jump-strength: 2.25
+  ban-message: '&cYou were permanently banned by the TrioGang GOD MACE.'
+  particles: true
+  sounds: true
+anti-farm:
+  repeat-kill-cooldown-seconds: 600

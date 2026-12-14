@@ -1,0 +1,11 @@
+name: TrioGang
+version: 1.0.0
+main: com.triogang.plugin.TrioGangPlugin
+api-version: '1.21.11'
+author: TrioGang
+description: Mace evolution event for Paper 1.21.11.
+commands:
+  triogang:
+    description: TrioGang Mace Evolution administration
+    usage: /TrioGang SMP <start|stop|restart|normal> or /TrioGang give <player> <mace>
+    aliases: [tg]
