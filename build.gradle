@@ -1,3 +1,4 @@
+
 plugins {
     id 'java'
 }
@@ -7,7 +8,9 @@ version = '1.0.0'
 
 repositories {
     mavenCentral()
-    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    maven {
+        url = 'https://repo.papermc.io/repository/maven-public/'
+    }
 }
 
 dependencies {
@@ -15,9 +18,24 @@ dependencies {
 }
 
 java {
-    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
 }
 
-processResources {
-    filteringCharset = 'UTF-8'
+sourceSets {
+    main {
+        java {
+            srcDirs = ['.']
+            include 'TrioGangPlugin.java'
+        }
+        resources {
+            srcDirs = ['.']
+            include 'plugin.yml', 'config.yml'
+        }
+    }
+}
+
+jar {
+    archiveBaseName = 'TrioGang'
 }
